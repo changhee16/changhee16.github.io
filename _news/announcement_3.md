@@ -1,8 +1,9 @@
 ---
 layout: post
-date: 2016-01-15 07:59:00-0400
+title: ICML 2026 AI4Science Workshop
+date: 2026-06-01
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement with Markdown emoji! :sparkles: :smile:
+Our work was accepted to the ICML 2026 AI4Science Workshop.
