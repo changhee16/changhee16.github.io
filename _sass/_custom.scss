@@ -1,0 +1,10 @@
+.publications .abbr abbr:has(.under-review-label),
+.publications .abbr .under-review-label {
+  background-color: #5b6268;
+  border-color: #5b6268;
+  color: #fff;
+}
+
+.publications .abbr abbr:has(.under-review-label) * {
+  color: #fff;
+}
