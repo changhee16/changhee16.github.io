@@ -32,3 +32,5 @@ I am a graduate researcher in the integrated M.S./Ph.D. program in Data Science 
 My research focuses on **LLM alignment and safety**, especially reward modeling, preference learning, and agentic LLMs. I am interested in building evaluation and training methods that preserve correctness and robustness as language models and their deployment environments evolve.
 
 I previously studied Computer Science and Philosophy at Sogang University. I am currently a visiting researcher at the University of Illinois Urbana-Champaign, hosted by Prof. Han Zhao.
+
+Outside research, I enjoy traveling to different countries and watching musicals.
