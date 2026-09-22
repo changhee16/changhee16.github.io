@@ -8,3 +8,10 @@
 .publications .abbr abbr:has(.under-review-label) * {
   color: #fff;
 }
+
+.travel-map {
+  height: 500px;
+  width: 100%;
+  border: 1px solid var(--global-divider-color);
+  z-index: 0;
+}
