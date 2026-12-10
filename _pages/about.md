@@ -6,7 +6,7 @@ subtitle: Graduate Researcher in Data Science at Seoul National University
 
 profile:
   align: right
-  image: changhee_cho_outdoor.jpg
+  image: changhee_cho_outdoor_wide.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Seoul National University</p>
@@ -28,16 +28,6 @@ latest_posts:
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}">
-
-<style>
-  .profile img {
-    display: block;
-    width: 100%;
-    max-width: 180px;
-    height: auto;
-    margin-inline: auto;
-  }
-</style>
 
 I am a graduate researcher in the integrated M.S./Ph.D. program in Data Science at [Seoul National University](https://www.snu.ac.kr/), advised by Prof. Jay-Yoon Lee in the [SKIML Lab](https://skiml.snu.ac.kr/).
 
