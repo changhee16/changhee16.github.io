@@ -4,7 +4,7 @@ cv:
   email: changhee1016@snu.ac.kr
   location: Seoul, South Korea
   image: ""
-  summary: Graduate researcher studying LLM alignment and safety, reward modeling, preference learning, and agentic LLMs.
+  summary: Graduate researcher studying LLM alignment and safety, reward modeling, preference learning, reliable evaluation, and robust post-training.
 
   social_networks:
     - network: GitHub
@@ -46,18 +46,18 @@ cv:
         position: Visiting Researcher, Siebel School of Computing and Data Science
         location: Champaign, IL, USA
         start_date: 2026-07
-        end_date: Present
+        end_date: 2027-01
         highlights:
           - Hosted by Prof. Han Zhao.
-          - Studying adaptive reward modeling under distribution shift.
+          - Investigating reward hacking in RLHF and developing adaptive reward modeling methods to maintain reliable reward signals under distribution shift.
       - company: SKIML Lab, Seoul National University
         position: Graduate Researcher
         location: Seoul, South Korea
         start_date: 2025-03
         end_date: Present
         highlights:
-          - Studying reward-model robustness and correctness under preference-based training.
-          - Leading LG AI Research collaboration on data selection and training for long-tail domain generalization.
+          - Investigating reliable LLM post-training, with a focus on reward model robustness, preference learning, and generalization.
+          - "LG AI Research Collaboration (Mar 2026 - Feb 2027): Leading research on data selection strategies for long-tail generalization in LLMs, achieving performance comparable to full-data training with substantially fewer training examples."
       - company: ISDS Lab, Sogang University
         position: Undergraduate Researcher
         location: Seoul, South Korea
@@ -82,6 +82,15 @@ cv:
         summary: AI audio guide project involving software design, model research, and user study analysis.
 
     Publications:
+      - title: "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models"
+        authors:
+          - Changhee Cho
+          - Donghyun Yun
+          - Seoyoung Park
+          - Jay-Yoon Lee
+        publisher: AAAI 2027 (AIA Track)
+        releaseDate: 2027
+        summary: Develops post-hoc reward model debiasing methods to reduce spurious style preferences while preserving correctness discrimination.
       - title: Evidence-Grounded Tree-Based Hypothesis Generation for Scientific Discovery
         authors:
           - Changhee Cho*
@@ -92,31 +101,22 @@ cv:
         publisher: ICML 2026 AI4Science Workshop
         releaseDate: 2026
         summary: Co-developed an evidence-grounded AI scientist agent with tree-structured hypothesis exploration. Equal contribution.
-      - title: "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models"
-        authors:
-          - Changhee Cho
-          - Donghyun Yun
-          - Seoyoung Park
-          - Jay-Yoon Lee
-        publisher: Under Review
-        releaseDate: 2026
-        summary: Strengthens correctness at representation and score levels to mitigate style bias while preserving reward-model performance.
-      - title: "UNREAL: UNcovering REAsoning Limits in MLLMs"
-        authors:
-          - Sung Geun An
-          - Changhee Cho
-          - Sunah O
-          - Jay-Yoon Lee
-        publisher: Under Review
-        releaseDate: 2026
-        summary: Introduces a simulation-based video VQA benchmark for rule-consistent reasoning under unreal physics.
       - title: "Beyond Stance: A Multi-Level Evaluation of Sycophancy in Argument Assessment on Controversial Topics"
         authors:
           - Changhee Cho
           - Yurim Son
-        publisher: Under Review
+        publisher: NeurIPS 2026 BiAlign Workshop
         releaseDate: 2026
         summary: Introduces a fallacy-controlled framework for measuring how user endorsement affects LLM evaluations of flawed arguments.
+      - title: "UNREAL: UNcovering REAsoning Limits in MLLMs"
+        authors:
+          - Sung Geun An*
+          - Sunah O*
+          - Changhee Cho
+          - Jay-Yoon Lee
+        publisher: Under Review
+        releaseDate: 2026
+        summary: Introduces a simulation-based video VQA benchmark for rule-consistent reasoning under unreal physics. Equal contribution by Sung Geun An and Sunah O.
 
     Teaching:
       - company: Seoul National University
@@ -149,4 +149,4 @@ cv:
     Interests:
       - name: Research Interests
         icon: fa-solid fa-flask
-        keywords: "LLM Alignment and Safety, Reward Modeling, Preference Learning, Agentic LLMs"
+        keywords: "LLM Alignment and Safety, Reward Modeling, Preference Learning, Reliable Evaluation, Robust Post-Training"

@@ -27,6 +27,16 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
+<style>
+  .profile img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    margin-inline: auto;
+  }
+</style>
+
 I am a graduate researcher in the integrated M.S./Ph.D. program in Data Science at [Seoul National University](https://www.snu.ac.kr/), advised by Prof. Jay-Yoon Lee in the [SKIML Lab](https://skiml.snu.ac.kr/).
 
 My research focuses on **LLM alignment and safety**, especially reward modeling, preference learning, and agentic LLMs. I am interested in building evaluation and training methods that preserve correctness and robustness as language models and their deployment environments evolve.
