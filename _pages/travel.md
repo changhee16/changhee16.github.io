@@ -3,7 +3,7 @@ layout: page
 permalink: /travel/
 title: Travel
 description: Places I have visited and the stories I brought back.
-nav: true
+nav: false
 nav_order: 6
 map: true
 ---
