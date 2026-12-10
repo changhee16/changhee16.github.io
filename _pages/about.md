@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/changhee-author-emphasis.css' | relative_url }}">
 
 I am a graduate researcher in the integrated M.S./Ph.D. program in Data Science at [Seoul National University](https://www.snu.ac.kr/), advised by Prof. Jay-Yoon Lee in the [SKIML Lab](https://skiml.snu.ac.kr/).
 
