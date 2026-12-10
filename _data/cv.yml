@@ -83,6 +83,7 @@ cv:
 
     Publications:
       - title: "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models"
+        url: https://changhee16.github.io/when-style-overrides-correctness/
         authors:
           - Changhee Cho
           - Donghyun Yun
