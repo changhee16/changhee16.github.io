@@ -1,7 +1,7 @@
 ---
 layout: post
 title: NeurIPS 2026 BiAlign Workshop acceptance
-date: 2026-12-09
+date: 2026-09-30
 inline: true
 related_posts: false
 ---

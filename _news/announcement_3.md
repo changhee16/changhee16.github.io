@@ -1,7 +1,7 @@
 ---
 layout: post
 title: ICML 2026 AI4Science Workshop
-date: 2026-06-01
+date: 2026-06-05
 inline: true
 related_posts: false
 ---

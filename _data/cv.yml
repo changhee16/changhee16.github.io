@@ -87,10 +87,10 @@ cv:
           - Changhee Cho
           - Donghyun Yun
           - Seoyoung Park
-          - Jay-Yoon Lee
+          - Jay-Yoon Lee†
         publisher: AAAI 2027 (AIA Track)
         releaseDate: 2027
-        summary: Develops post-hoc reward model debiasing methods to reduce spurious style preferences while preserving correctness discrimination.
+        summary: Develops post-hoc reward model debiasing methods to reduce spurious style preferences while preserving correctness discrimination. † Corresponding author.
       - title: Evidence-Grounded Tree-Based Hypothesis Generation for Scientific Discovery
         authors:
           - Changhee Cho*
@@ -100,7 +100,7 @@ cv:
           - Jiho Sim*
         publisher: ICML 2026 AI4Science Workshop
         releaseDate: 2026
-        summary: Co-developed an evidence-grounded AI scientist agent with tree-structured hypothesis exploration. Equal contribution.
+        summary: Co-developed an evidence-grounded AI scientist agent with tree-structured hypothesis exploration. All authors contributed equally (co-first authors).
       - title: "Beyond Stance: A Multi-Level Evaluation of Sycophancy in Argument Assessment on Controversial Topics"
         authors:
           - Changhee Cho
@@ -113,10 +113,10 @@ cv:
           - Sung Geun An*
           - Sunah O*
           - Changhee Cho
-          - Jay-Yoon Lee
+          - Jay-Yoon Lee†
         publisher: Under Review
         releaseDate: 2026
-        summary: Introduces a simulation-based video VQA benchmark for rule-consistent reasoning under unreal physics. Equal contribution by Sung Geun An and Sunah O.
+        summary: Introduces a simulation-based video VQA benchmark for rule-consistent reasoning under unreal physics. * Co-first authors (equal contribution); † Corresponding author.
 
     Teaching:
       - company: Seoul National University
